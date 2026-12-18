@@ -8,10 +8,13 @@
     "hackerone-mcp": "./index.js"
   },
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+    "test": "node --test"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.27.1"
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1"
   },
   "engines": {
     "node": ">=18.0.0"
